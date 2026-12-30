@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "empty-description-is-rejected",
+    "kind": "interactive",
+    "goal": "Die Aktivität ist von der Startseite aus erreichbar und führt zum Archiv",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Open the app",
+      "Press the Aktivität tab",
+      "Press the Zum Archiv button"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Aktivität"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ihre zuletzt gespeicherten Aufnahmen."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Zum Archiv"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Archiv"
+      }
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:03:54.172Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Ich beantrage Kindergeld für zwei Kinder\" into textbox \"Beschreiben Sie kurz, worum es geht\" in \"Grundlage\"",
+        "target": {
+          "role": "textbox",
+          "name": "Beschreiben Sie kurz, worum es geht",
+          "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …",
+          "within": "Grundlage"
+        },
+        "value": "Ich beantrage Kindergeld für zwei Kinder"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Schriftstück erstellen\"",
+        "target": {
+          "role": "button",
+          "name": "Schriftstück erstellen"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "generate-formular-in-ukrainian.e2e.ts::generate-formular-in-ukrainian",
+      "targetId": "web",
+      "instructionDigest": "f5af349c1f92b5e97bad1796a67100ceab51a0ef7b3ab7a369a2523e6e1f36e2",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Entered \"Ich beantrage Kindergeld für zwei Kinder\" in the description and pressed \"Schriftstück erstellen\". The generated Ukrainian document (\"Формуляр заяви на дитячу допомогу\") appeared with \"Im Archiv gespeichert\" and a \"Zum Archiv\" button.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "textbox",
+        "name": "Beschreiben Sie kurz, worum es geht",
+        "text": "Ich beantrage Kindergeld für zwei Kinder",
+        "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …",
+        "value": "Ich beantrage Kindergeld für zwei Kinder"
+      },
+      {
+        "role": "heading",
+        "name": "Ihr Schriftstück"
+      },
+      {
+        "text": "Українська"
+      },
+      {
+        "role": "heading",
+        "name": "Формуляр заяви на дитячу допомогу"
+      },
+      {
+        "text": "Формуляр заяви на дитячу допомогу Ім'я та прізвище: Olena Kovalenko Адреса: Hauptstraße 5 Кількість дітей: 2"
+      },
+      {
+        "text": "Im Archiv gespeichert"
+      },
+      {
+        "role": "button",
+        "name": "Zum Archiv"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Beschreiben Sie kurz, worum es geht",
+        "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …"
+      }
+    ],
+    "endWaitMs": 11459,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

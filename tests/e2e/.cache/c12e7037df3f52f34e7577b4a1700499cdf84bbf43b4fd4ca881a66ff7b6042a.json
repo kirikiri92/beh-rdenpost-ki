@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T08:25:28.028Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Sign in with Internet Identity\"",
+        "target": {
+          "role": "button",
+          "name": "Sign in with Internet Identity"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "voice-capture-saved.e2e.ts::voice-capture-saved",
+      "targetId": "web",
+      "instructionDigest": "efe8a2bccd9db0f66bec777b682daa4822de63296bdfdc3ef01198f0074283ad",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Signed in via \"Sign in with Internet Identity\"; the app now shows the signed-in \"Dokument erfassen\" screen with an \"Abmelden\" button and the \"Aufnahme starten\" control. No further action taken.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Abmelden"
+      },
+      {
+        "role": "button",
+        "name": "Erfassen"
+      },
+      {
+        "role": "button",
+        "name": "Zugangsanfragen"
+      },
+      {
+        "role": "heading",
+        "name": "Dokument erfassen"
+      },
+      {
+        "text": "Laden Sie offizielle Schreiben hoch oder sprechen Sie Ihr Anliegen ein, um es digital zu erfassen."
+      },
+      {
+        "role": "heading",
+        "name": "Mit Kamera erfassen"
+      },
+      {
+        "text": "Foto von einem vorhandenen Dokument aufnehmen"
+      },
+      {
+        "role": "button",
+        "name": "Kamera starten"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Willkommen bei Behördenpost KI"
+      },
+      {
+        "text": "Melden Sie sich mit Ihrer Internet Identity an, um Ihre Schriftstücke privat zu erfassen."
+      },
+      {
+        "role": "button",
+        "name": "Sign in with Internet Identity"
+      }
+    ],
+    "endWaitMs": 20434,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

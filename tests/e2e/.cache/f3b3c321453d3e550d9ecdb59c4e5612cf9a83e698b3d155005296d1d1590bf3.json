@@ -1,0 +1,94 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:01:54.013Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Ich beantrage Wohngeld für meine vierkö…\" into textbox \"Beschreiben Sie kurz, worum es geht\" in \"Grundlage\"",
+        "target": {
+          "role": "textbox",
+          "name": "Beschreiben Sie kurz, worum es geht",
+          "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …",
+          "within": "Grundlage"
+        },
+        "value": "Ich beantrage Wohngeld für meine vierköpfige Familie"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Schriftstück erstellen\"",
+        "target": {
+          "role": "button",
+          "name": "Schriftstück erstellen"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "generate-antrag-and-open-in-archive.e2e.ts::generate-antrag-and-open-in-archive",
+      "targetId": "web",
+      "instructionDigest": "c4a0faf39c7d67bc548b1c1a5524014a365d2ec1d722699bb545061a59545437",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Entered the description \"Ich beantrage Wohngeld für meine vierköpfige Familie\" and pressed \"Schriftstück erstellen\". The generated document \"Antrag auf Wohngeld\" appeared with the note \"Im Archiv gespeichert\" and a \"Zum Archiv\" button. Did not open the Archiv.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "textbox",
+        "name": "Beschreiben Sie kurz, worum es geht",
+        "text": "Ich beantrage Wohngeld für meine vierköpfige Familie",
+        "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …",
+        "value": "Ich beantrage Wohngeld für meine vierköpfige Familie"
+      },
+      {
+        "role": "heading",
+        "name": "Ihr Schriftstück"
+      },
+      {
+        "text": "Deutsch"
+      },
+      {
+        "role": "heading",
+        "name": "Antrag auf Wohngeld"
+      },
+      {
+        "text": "Antrag auf Wohngeld Sehr geehrte Damen und Herren, hiermit beantrage ich die Gewährung von Wohngeld für meine vierköpfige Familie. Mit freundlichen Grüßen"
+      },
+      {
+        "text": "Im Archiv gespeichert"
+      },
+      {
+        "role": "button",
+        "name": "Zum Archiv"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Beschreiben Sie kurz, worum es geht",
+        "placeholder": "Zum Beispiel: Antrag auf Wohngeld für eine vierköpfige Familie …"
+      }
+    ],
+    "endWaitMs": 11455,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

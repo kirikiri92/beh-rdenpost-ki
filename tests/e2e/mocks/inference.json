@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "flowId": "translate-de-ru",
+      "match": "Wohngeld",
+      "reply": "Пособие на жильё"
+    },
+    {
+      "flowId": "translate-ru-uk",
+      "match": "Пособие",
+      "reply": "Допомога на житло"
+    },
+    {
+      "flowId": "translate-uk-de",
+      "match": "Допомога",
+      "reply": "Wohngeld"
+    }
+  ]
+}

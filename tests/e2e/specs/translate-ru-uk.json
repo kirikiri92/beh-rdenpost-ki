@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "translate-ru-uk",
+    "kind": "interactive",
+    "goal": "Russischen Text eingeben und die ukrainische Übersetzung sehen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Übersetzer screen",
+      "Translate the Russian text Пособие with the target language Українська"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Übersetzer"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Допомога на житло"
+      }
+    ],
+    "mocks": {
+      "inference": [
+        {
+          "match": "Пособие",
+          "reply": "Допомога на житло"
+        }
+      ]
+    }
+  }
+}

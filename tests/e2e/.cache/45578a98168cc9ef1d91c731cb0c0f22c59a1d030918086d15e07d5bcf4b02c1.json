@@ -1,0 +1,108 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:02:30.944Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Schriftstück\"",
+        "target": {
+          "role": "button",
+          "name": "Schriftstück"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "generate-formular-in-ukrainian.e2e.ts::generate-formular-in-ukrainian",
+      "targetId": "web",
+      "instructionDigest": "94082544e43dc9ce900dd7bc78971946f83ed5936f31db4b76895a2804ba7801",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Schriftstück\" in the navigation; the Schriftstück erstellen screen opened with Art des Schriftstücks (Antrag/Brief/Formular), Grundlage, Sprache and the \"Schriftstück erstellen\" button.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Schriftstück erstellen"
+      },
+      {
+        "text": "Beschreiben Sie Ihr Anliegen – die KI formuliert ein passendes Schriftstück."
+      },
+      {
+        "text": "Art des Schriftstücks"
+      },
+      {
+        "text": "Antrag"
+      },
+      {
+        "text": "Brief"
+      },
+      {
+        "text": "Formular"
+      },
+      {
+        "text": "Grundlage"
+      },
+      {
+        "role": "button",
+        "name": "Beschreibung",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Kamera öffnen"
+      },
+      {
+        "role": "heading",
+        "name": "Brief erfassen"
+      },
+      {
+        "text": "Foto machen oder Text einfügen"
+      },
+      {
+        "role": "heading",
+        "name": "Übersetzer"
+      },
+      {
+        "text": "Texte eingeben & übersetzen"
+      },
+      {
+        "role": "heading",
+        "name": "Kamera-Übersetzung"
+      },
+      {
+        "text": "Dokumente direkt scannen"
+      },
+      {
+        "role": "heading",
+        "name": "Archiv"
+      }
+    ],
+    "endWaitMs": 10730,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

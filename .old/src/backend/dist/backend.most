@@ -1,0 +1,239 @@
+// Version: 4.0.0
+type AccessControlState__204832294 =
+  {
+    var adminAssigned : Bool;
+    userRoles : Map__708614415<Principal, UserRole__256279894>
+  };
+type AccessRequest__221817684 =
+  {
+    decidedAt : ?Timestamp__771871407;
+    displayName : ?Text;
+    principal : Principal;
+    requestedAt : Timestamp__771871407;
+    status : AccessStatus__119060038
+  };
+type AccessRequest__380420845 =
+  {
+    decidedAt : ?Timestamp__494069283;
+    displayName : ?Text;
+    principal : Principal;
+    requestedAt : Timestamp__494069283;
+    status : AccessStatus__172753980
+  };
+type AccessRequest__400401320 =
+  {
+    decidedAt : ?Timestamp__362552721;
+    displayName : ?Text;
+    principal : Principal;
+    requestedAt : Timestamp__362552721;
+    status : AccessStatus__5181141
+  };
+type AccessRequest__752010784 =
+  {
+    decidedAt : ?Timestamp__301639476;
+    displayName : ?Text;
+    principal : Principal;
+    requestedAt : Timestamp__301639476;
+    status : AccessStatus__1060653093
+  };
+type AccessStatus__1060653093 = {#approved; #pending; #rejected};
+type AccessStatus__119060038 = {#approved; #pending; #rejected};
+type AccessStatus__172753980 = {#approved; #pending; #rejected};
+type AccessStatus__5181141 = {#approved; #pending; #rejected};
+type CaptureId__492573363 = Nat;
+type CaptureKind__59094672 = {#camera; #text; #voice};
+type CaptureKind__885987476 = {#camera; #text; #voice};
+type CaptureKind__927045682 = {#camera; #text; #voice};
+type CaptureKind__933518524 = {#camera; #voice};
+type Capture__205372414 =
+  {
+    createdAt : Timestamp__494069283;
+    fileRef : ?Text;
+    id : Nat;
+    kind : CaptureKind__59094672;
+    language : Language__875804060;
+    owner : Principal;
+    recognizedText : ?Text;
+    title : Text
+  };
+type Capture__281035956 =
+  {
+    createdAt : Timestamp__771871407;
+    fileRef : ?Text;
+    id : Nat;
+    kind : CaptureKind__933518524;
+    language : Language__879487106;
+    owner : Principal;
+    recognizedText : ?Text;
+    title : Text
+  };
+type Capture__359605074 =
+  {
+    createdAt : Timestamp__301639476;
+    fileRef : ?Text;
+    id : CaptureId__492573363;
+    kind : CaptureKind__927045682;
+    language : Language__22065978;
+    owner : Principal;
+    recognizedText : ?Text;
+    title : Text
+  };
+type Capture__686155466 =
+  {
+    createdAt : Timestamp__362552721;
+    fileRef : ?Text;
+    id : Nat;
+    kind : CaptureKind__885987476;
+    language : Language__170995691;
+    owner : Principal;
+    recognizedText : ?Text;
+    title : Text
+  };
+type Data__788600287<K, V> =
+  {var count : Nat__402453670; kvs : [var ?(K, V)]};
+type DocumentId__668020087 = Nat;
+type DocumentId__962242127 = DocumentId__668020087;
+type DocumentKind__572031146 = {#antrag; #brief; #formular};
+type DocumentKind__573700755 = {#antrag; #brief; #formular};
+type DocumentStoreState__133233411 =
+  {
+    byOwner : Map__708614415<Principal, List__971900258<Nat>>;
+    counter : {var nextId : Nat};
+    documents : Map__708614415<Nat, GeneratedDocument__407044589>
+  };
+type GeneratedDocument__142835045 = GeneratedDocument__941292194;
+type GeneratedDocument__407044589 =
+  {
+    body : Text;
+    createdAt : Timestamp__362552721;
+    id : Nat;
+    kind : DocumentKind__572031146;
+    language : Language__170995691;
+    owner : Principal;
+    sourceText : Text;
+    title : Text
+  };
+type GeneratedDocument__941292194 =
+  {
+    body : Text;
+    createdAt : Timestamp__301639476;
+    id : DocumentId__668020087;
+    kind : DocumentKind__573700755;
+    language : Language__22065978;
+    owner : Principal;
+    sourceText : Text;
+    title : Text
+  };
+type Internal__490304972<K, V> =
+  {children : [var ?Node__431649168<K, V>]; data : Data__788600287<K, V>};
+type Language__170995691 = {#de; #ru; #uk};
+type Language__22065978 = {#de; #ru; #uk};
+type Language__875804060 = {#de; #ru; #uk};
+type Language__879487106 = {#de; #ru; #uk};
+type Leaf__980843946<K, V> = {data : Data__788600287<K, V>};
+type List__150337535<T> =
+  {
+    var blockIndex : Nat__402453670;
+    var blocks : [var [var ?T]];
+    var elementIndex : Nat__402453670
+  };
+type List__971900258<T> = List__150337535<T>;
+type Map__708614415<K, V> = Map__971250969<K, V>;
+type Map__89396485<K, V> =
+  {var root : Node__431649168<K, V>; var size : Nat__402453670};
+type Map__971250969<K, V> = Map__89396485<K, V>;
+type Nat__402453670 = Nat__920180692;
+type Nat__920180692 = Nat;
+type NewActor__659962836 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessRequests : Map__708614415<Principal, AccessRequest__380420845>;
+    captureCounter : {var nextId : Nat};
+    captures : Map__708614415<Nat, Capture__205372414>;
+    operator : {var principal : ?Principal}
+  };
+type NewActor__769816496 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessRequests : Map__708614415<Principal, AccessRequest__221817684>;
+    captureCounter : {var nextId : Nat};
+    captures : Map__708614415<Nat, Capture__281035956>;
+    operator : {var principal : ?Principal}
+  };
+type NewActor__850206296 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessRequests : Map__708614415<Principal, AccessRequest__400401320>;
+    captureCounter : {var nextId : Nat};
+    captures : Map__708614415<Nat, Capture__686155466>;
+    documentStore : DocumentStoreState__133233411;
+    operator : {var principal : ?Principal}
+  };
+type Node__431649168<K, V> =
+  {#internal : Internal__490304972<K, V>; #leaf : Leaf__980843946<K, V>};
+type OldActor__1004130140 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessRequests : Map__708614415<Principal, AccessRequest__400401320>;
+    captureCounter : {var nextId : Nat};
+    captures : Map__708614415<Nat, Capture__686155466>;
+    operator : {var principal : ?Principal}
+  };
+type OldActor__512397517 = {};
+type OldActor__845047492 =
+  {
+    accessControlState : AccessControlState__204832294;
+    accessRequests : Map__708614415<Principal, AccessRequest__380420845>;
+    captureCounter : {var nextId : Nat};
+    captures : Map__708614415<Nat, OldCapture__970781629>;
+    operator : {var principal : ?Principal}
+  };
+type OldCaptureKind__117289002 = {#camera; #voice};
+type OldCapture__970781629 =
+  {
+    createdAt : Timestamp__494069283;
+    fileRef : ?Text;
+    id : Nat;
+    kind : OldCaptureKind__117289002;
+    language : Language__875804060;
+    owner : Principal;
+    recognizedText : ?Text;
+    title : Text
+  };
+type Timestamp__301639476 = Int;
+type Timestamp__362552721 = Int;
+type Timestamp__494069283 = Int;
+type Timestamp__771871407 = Int;
+type UserRole__256279894 = {#admin; #guest; #user};
+{
+  "00000000_000000" : (old : OldActor__512397517) -> NewActor__769816496;
+  "20261230_090000" : (old : OldActor__845047492) -> NewActor__659962836;
+  "20270102_120000" : (old : OldActor__1004130140) -> NewActor__850206296
+}
+actor  {
+  stable accessControlState :
+    {
+      var adminAssigned : Bool;
+      userRoles : Map__708614415<Principal, UserRole__256279894>
+    };
+  stable accessRequests :
+    {
+      var root : Node__431649168<Principal, AccessRequest__752010784>;
+      var size : Nat__402453670
+    };
+  stable captureCounter : {var nextId : Nat};
+  stable captures :
+    {
+      var root : Node__431649168<CaptureId__492573363, Capture__359605074>;
+      var size : Nat__402453670
+    };
+  stable documentStore :
+    {
+      byOwner :
+        Map__708614415<Principal, List__971900258<DocumentId__962242127>>;
+      counter : {var nextId : Nat};
+      documents :
+        Map__708614415<DocumentId__962242127, GeneratedDocument__142835045>
+    };
+  stable operator : {var principal : ?Principal}
+};

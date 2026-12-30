@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:01:54.015Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Öffnen\" in \"Antrag\"",
+        "target": {
+          "role": "button",
+          "name": "Öffnen",
+          "within": "Antrag"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "generate-antrag-and-open-in-archive.e2e.ts::generate-antrag-and-open-in-archive",
+      "targetId": "web",
+      "instructionDigest": "591f1749d490ba48b119f2b6d94c2eefb50816da85f9e11ce08deefb56e3bc6f",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Öffnen\" on the Antrag card in the Archiv. The card expanded to show \"Vollständiger Text\" with the full Antrag auf Wohngeld text, and the button now reads \"Schließen\".",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "button",
+        "name": "Schließen",
+        "states": [
+          "expanded"
+        ]
+      },
+      {
+        "text": "Vollständiger Text"
+      },
+      {
+        "text": "Antrag auf Wohngeld Sehr geehrte Damen und Herren, hiermit beantrage ich die Gewährung von Wohngeld für meine vierköpfige Familie. Mit freundlichen Grüßen"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "text": "Antrag auf Wohngeld Sehr geehrte Damen und Herren, hiermit beantrage ich die Gewährung von Wohngeld für meine vierköpfige Familie. Mit freun…"
+      },
+      {
+        "role": "button",
+        "name": "Öffnen"
+      }
+    ],
+    "endWaitMs": 10675,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

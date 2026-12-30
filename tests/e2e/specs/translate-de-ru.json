@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "translate-de-ru",
+    "kind": "interactive",
+    "goal": "Deutschen Text eingeben und die russische Übersetzung sehen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Übersetzer screen",
+      "Translate the German text Wohngeld with the target language Русский"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Übersetzer"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Übersetzung"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Русский"
+      }
+    ],
+    "mocks": {
+      "inference": [
+        {
+          "match": "Wohngeld",
+          "reply": "Пособие на жильё"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "translator-usable-and-archive-empty",
+    "kind": "interactive",
+    "goal": "Der Übersetzer ist bedienbar und das Archiv zeigt seinen Leerzustand",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the app",
+      "Press the Archiv tab",
+      "Press the Übersetzer tab",
+      "Press the Übersetzen button with an empty text field, which the app rejects"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Übersetzer"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Noch keine Aufnahmen gespeichert"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Übersetzen"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Übersetzer"
+      }
+    ]
+  }
+}

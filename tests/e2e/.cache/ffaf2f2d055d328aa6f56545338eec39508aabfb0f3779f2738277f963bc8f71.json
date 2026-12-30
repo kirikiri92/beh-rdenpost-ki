@@ -1,0 +1,120 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T08:27:00.578Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Behördenbrief Mietvertrag\" into textbox \"Erkannter Text\" in \"Zuhören\"",
+        "target": {
+          "role": "textbox",
+          "name": "Erkannter Text",
+          "placeholder": "Sprechen Sie Ihr Anliegen ein oder tippen Sie den Text hier ein.",
+          "within": "Zuhören"
+        },
+        "value": "Behördenbrief Mietvertrag"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Speichern\" in \"Zuhören\"",
+        "target": {
+          "role": "button",
+          "name": "Speichern",
+          "within": "Zuhören"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "voice-capture-saved.e2e.ts::voice-capture-saved",
+      "targetId": "web",
+      "instructionDigest": "c0bb8dcee0eb5cd7aef447f513812bea5443603bf1e3737c91382b9097893cc1",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Typed \"Behördenbrief Mietvertrag\" into the \"Erkannter Text\" field and pressed Speichern. The app confirmed \"„Sprachaufnahme 1“ wurde gespeichert.\" and listed the new recording \"Sprachaufnahme 1\" with text \"Behördenbrief Mietvertrag\" (30.12.2026, 08:26) under \"Meine Aufnahmen\" (1 Aufnahme).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "status",
+        "name": "„Sprachaufnahme 1“ wurde gespeichert."
+      },
+      {
+        "text": "„Sprachaufnahme 1“ wurde gespeichert."
+      },
+      {
+        "role": "button",
+        "name": "Aufnahme starten"
+      },
+      {
+        "text": "1 Aufnahme"
+      },
+      {
+        "text": "Sprache"
+      },
+      {
+        "role": "heading",
+        "name": "Sprachaufnahme 1"
+      },
+      {
+        "text": "Behördenbrief Mietvertrag"
+      },
+      {
+        "role": "button",
+        "name": "Löschen: Sprachaufnahme 1"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "alert",
+        "name": "Mikrofonzugriff nicht möglich. Bitte erlauben Sie den Zugriff in Ihrem Browser."
+      },
+      {
+        "text": "Mikrofonzugriff nicht möglich. Bitte erlauben Sie den Zugriff in Ihrem Browser."
+      },
+      {
+        "text": "Erkannter Text"
+      },
+      {
+        "role": "textbox",
+        "name": "Erkannter Text",
+        "placeholder": "Sprechen Sie Ihr Anliegen ein oder tippen Sie den Text hier ein."
+      },
+      {
+        "role": "button",
+        "name": "Speichern"
+      },
+      {
+        "role": "button",
+        "name": "Abbrechen"
+      },
+      {
+        "role": "heading",
+        "name": "Noch keine Aufnahmen"
+      },
+      {
+        "text": "Ihre erfassten Dokumente erscheinen hier, sobald Sie die erste Aufnahme gespeichert haben."
+      }
+    ],
+    "endWaitMs": 11126,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

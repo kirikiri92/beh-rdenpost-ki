@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "translator-and-activity",
+    "kind": "interactive",
+    "goal": "Übersetzer im neuen Design nutzen und die Übersetzung im Aktivitätsbereich wiederfinden",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the app",
+      "Press Übersetzer",
+      "Type Hallo Welt in the text field and press Übersetzen",
+      "Press Im Archiv speichern",
+      "Press Aktivität"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Start"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Text eingeben und zwischen Deutsch, Russisch und Ukrainisch übersetzen."
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Übersetzung"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Im Archiv gespeichert"
+      },
+      {
+        "afterStep": 4,
+        "expectText": "Hallo Welt"
+      }
+    ]
+  }
+}

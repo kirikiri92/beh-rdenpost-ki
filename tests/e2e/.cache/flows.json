@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "flows": {
+    "camera-and-archive-empty": {
+      "flowId": "camera-and-archive-empty",
+      "specDigest": "2931961425506dd2e4cdcd355f31baa89cef61bbd89d7015ff9cd52770650aa2",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T10:44:36.533Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "7a837d6a0ef7fd6b8d5271ec97b06349231737c01bdba9fcc56562d33a7db0ef.json",
+        "44be87e658867ba81321aba02e7f973858814464ad5cd21e7cd935c29aa3fd26.json",
+        "7e7b055a299eb00291169b5831335b3859263109b9c8d4a614cfdcec9edc8436.json"
+      ],
+      "ranAfter": [
+        "translator-and-activity",
+        "translator-usable-and-archive-empty"
+      ],
+      "ranWith": [
+        "translator-and-activity",
+        "translator-usable-and-archive-empty"
+      ],
+      "passedTree": "d147f6374f4f90d8fa6de47415455757ce5dc609",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "empty-description-is-rejected": {
+      "flowId": "empty-description-is-rejected",
+      "specDigest": "26b63babb837014fe220e41d2c4d1a874b9dfb7976311f5c4e9ec6a91c913326",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:38:57.627Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "bb9be9ec7131b8577e25bb61d82ec009cb7ede2aa70f1a54750ea901c6af5f74.json",
+        "6478d748a0eb6d8d30b1bf5d33db1ce9f7bd6a10f8fabae6a1ba2c30cf6e0654.json"
+      ],
+      "ranAfter": [
+        "generate-antrag-and-open-in-archive",
+        "generate-brief-in-russian",
+        "generate-formular-in-ukrainian",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "ranWith": [
+        "generate-antrag-and-open-in-archive",
+        "generate-brief-in-russian",
+        "generate-formular-in-ukrainian",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "generate-antrag-and-open-in-archive": {
+      "flowId": "generate-antrag-and-open-in-archive",
+      "specDigest": "4f6e27a56ad231a49a7b70b4ea9dc6e8e3376edab5cfcf031aaef5b838a9165e",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:41:15.295Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "35bce2c68ca3ae3427fb8c04851a9542fa02b7b4aa40e9d5b0d8eed5f8b5cfbb.json",
+        "80df52c79354dc93c36b67ca4d5db9eb900b85126b0563288577902fdb4b5e49.json"
+      ],
+      "ranAfter": [
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "ranWith": [
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "readOnly": true
+    },
+    "generate-brief-in-russian": {
+      "flowId": "generate-brief-in-russian",
+      "specDigest": "e0ef3a302df3a582396ae94bba0c565b83008e00d4456241c590212acd92e1b2",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:38:57.627Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "6d70aa37a2d805007a4c812697ecf6dbb253f392eff35cf5560ebbc1861593ec.json"
+      ],
+      "ranAfter": [
+        "generate-antrag-and-open-in-archive",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "ranWith": [
+        "generate-antrag-and-open-in-archive",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "generate-formular-in-ukrainian": {
+      "flowId": "generate-formular-in-ukrainian",
+      "specDigest": "256127a6e43948860a667397c561c524422c7fa83c5bb7a40b45139d0aff24d9",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:38:57.627Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "d1adf5acb07e0cc1899f6d9cacead9786a47d983bd3e9ca758f12009fca080e7.json"
+      ],
+      "ranAfter": [
+        "generate-antrag-and-open-in-archive",
+        "generate-brief-in-russian",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "ranWith": [
+        "generate-antrag-and-open-in-archive",
+        "generate-brief-in-russian",
+        "installable-web-app",
+        "nav-start-activity-only"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "installable-web-app": {
+      "flowId": "installable-web-app",
+      "specDigest": "729e49690e24cd105850f72a7ac891509b969ad09e7336693aa7969c8e030508",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:38:57.626Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [],
+      "ranAfter": [
+        "nav-start-activity-only"
+      ],
+      "ranWith": [
+        "nav-start-activity-only"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "nav-start-activity-only": {
+      "flowId": "nav-start-activity-only",
+      "specDigest": "4e110469205b63ba945edc964ba2045e821050bb68782d13705429d56bd09bc5",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:35:51.079Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "2edcc71cafd2c1a344c7fdb5d84edaf6b56bc77781df74729a5c9ad3323b5865.json",
+        "e4f0ed25a37780a6c7cc41916909867d85ca76802a9aa280eafc153045a9e2b9.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "d147f6374f4f90d8fa6de47415455757ce5dc609",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "translate-de-ru": {
+      "flowId": "translate-de-ru",
+      "specDigest": "98cd692e7aa22dac46d2edf4b6b93f31ac78b8306b6b71b55b291e156af63843",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:22:01.915Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "a195dc4d1b94d0c7b7b19bac6c165045c90d1ccc826f9599de1f8eee3b620291.json",
+        "143b2ef09753e6d36bfc5b2b734c5da915c65763bf189ded472b3b837f899205.json"
+      ],
+      "ranAfter": [
+        "camera-and-archive-empty",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ],
+      "ranWith": [
+        "camera-and-archive-empty",
+        "empty-description-is-rejected",
+        "generate-antrag-and-open-in-archive",
+        "generate-brief-in-russian",
+        "generate-formular-in-ukrainian",
+        "home-design-and-nav",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ]
+    },
+    "translate-ru-uk": {
+      "flowId": "translate-ru-uk",
+      "specDigest": "c8e3be4de1d89d90661410b1b21631419b29e882fa70c5b734ed312ed760315a",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:21:09.758Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "0640c1389cba0d2c9874041333873f6c5c5fee42b5684fc6b1ea1d94d2c6b65c.json",
+        "cf28266f6e0adfb9e635a88d5338468ca9f9f11ef81d278776aea0530988de60.json"
+      ],
+      "ranAfter": [
+        "camera-and-archive-empty",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ],
+      "ranWith": [
+        "camera-and-archive-empty",
+        "translate-de-ru",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "translate-uk-de": {
+      "flowId": "translate-uk-de",
+      "specDigest": "f8d10561584a3c0fe29d81303f242c2555e95142aaf3456469af7b8f278aab22",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T11:21:09.759Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "0fd1bdece9f3fa10185a19401a758ef27938f2f5c408009a8efca64484f20e8a.json",
+        "04018a60ad6683c461d69baf50a093b990cebdf180964d5f9d7be8ed17a78efd.json"
+      ],
+      "ranAfter": [
+        "camera-and-archive-empty",
+        "translate-ru-uk",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ],
+      "ranWith": [
+        "camera-and-archive-empty",
+        "translate-de-ru",
+        "translate-ru-uk",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty",
+        "voice-capture-saved"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "translator-and-activity": {
+      "flowId": "translator-and-activity",
+      "specDigest": "9654af94b1e7534498a177b83ee6d8f6be5cda2b8ff46334761dddd2dc203c19",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T10:42:41.427Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "f166a23d0ad9f124940b3302437064b225b45c1e86dd1b3044cc339732bc19b8.json",
+        "9dbe1af8074ca1f2e5a4e3bc019a717c00b15b9ead29293aed3328daed556fb8.json",
+        "0a16e92aff156412c0fc5c9ab825e7872a7f5f171eafa63d54ed39009de6a26e.json",
+        "ee4d1da2f242aa9545af054462c3841cc6493d6bc8d7019487f405afdc588bf9.json"
+      ],
+      "ranAfter": [
+        "translator-usable-and-archive-empty"
+      ],
+      "ranWith": [
+        "translator-usable-and-archive-empty"
+      ],
+      "passedTree": "4b9c8c02492e1ce7650d41cfcd0aeb2d2acc4095",
+      "visitedPaths": [
+        "/"
+      ]
+    },
+    "translator-usable-and-archive-empty": {
+      "flowId": "translator-usable-and-archive-empty",
+      "specDigest": "10332503dde1812ad7c3e569a677673adfcb9d4b5f69d6de99ddeefb16235753",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T10:42:41.426Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "9f6a0371bc98951ab281a0223bffd01b9ab76c842342d29a0008df2ed1fdb892.json",
+        "6b58543729b530643a6fa2b4842aafe86c616599e5881bb082dbe5925ae24b26.json",
+        "bb3413138e4fd16745062899fea6deb82487a56f820ac59bf24705632486cbfc.json"
+      ],
+      "ranAfter": [],
+      "ranWith": [],
+      "passedTree": "d147f6374f4f90d8fa6de47415455757ce5dc609",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    },
+    "voice-capture-saved": {
+      "flowId": "voice-capture-saved",
+      "specDigest": "88699fceb9968aea61dbf3238a8b06b69de71b3450fa1210e9365a0bf3e1f806",
+      "status": "recorded",
+      "recordedAt": "2026-12-30T10:44:36.533Z",
+      "recordedBy": "deepseek-v4.1-flash",
+      "entries": [
+        "cd3f50a500320c89b724bbf3c55ebfccfe9fd465864881a7170d2182df5fc440.json"
+      ],
+      "ranAfter": [
+        "camera-and-archive-empty",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty"
+      ],
+      "ranWith": [
+        "camera-and-archive-empty",
+        "translator-and-activity",
+        "translator-usable-and-archive-empty"
+      ],
+      "passedTree": "d147f6374f4f90d8fa6de47415455757ce5dc609",
+      "visitedPaths": [
+        "/"
+      ],
+      "readOnly": true
+    }
+  }
+}

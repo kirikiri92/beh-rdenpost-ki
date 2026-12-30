@@ -1,0 +1,261 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Figtree";
+  src: url("/assets/fonts/Figtree.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Space Grotesk";
+  src: url("/assets/fonts/SpaceGrotesk.woff2") format("woff2");
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Geist Mono";
+  src: url("/assets/fonts/GeistMono.woff2") format("woff2");
+  font-display: swap;
+}
+
+/*
+ * Behördenpost KI — "Nacht-Kommando" design system (from uploaded photo).
+ * Dark navy gradient canvas, electric cyan accent with soft glow,
+ * rounded navy cards with hairline cyan-tinted borders, light type.
+ * Single dark theme; mobile-first for a 360px Android viewport.
+ */
+@layer base {
+  :root {
+    --font-display: "Space Grotesk", sans-serif;
+    --font-body: "Figtree", sans-serif;
+    --font-mono: "Geist Mono", monospace;
+    --radius: 1rem; /* 16px cards */
+
+    /* Gradient stops — navy #030b1c (top) → lighter blue (bottom) */
+    --bg-top: 0.16 0.045 262; /* ≈ #030b1c */
+    --bg-mid: 0.205 0.06 258;
+    --bg-bottom: 0.285 0.085 250; /* lighter blue near bottom */
+
+    /* Surfaces — navy, slightly lighter than canvas */
+    --background: 0.185 0.05 260;
+    --foreground: 0.975 0.006 250; /* near-white headings/body */
+    --card: 0.235 0.055 258; /* card surface */
+    --card-foreground: 0.975 0.006 250;
+    --popover: 0.255 0.06 258;
+    --popover-foreground: 0.975 0.006 250;
+
+    /* Primary — electric cyan #00e5ff */
+    --primary: 0.82 0.145 205;
+    --primary-foreground: 0.16 0.045 262; /* deep navy ink on cyan */
+
+    /* Secondary / muted — muted navy & blue-grey text */
+    --secondary: 0.265 0.05 258;
+    --secondary-foreground: 0.9 0.012 250;
+    --muted: 0.265 0.05 258;
+    --muted-foreground: 0.68 0.028 250; /* muted blue-grey secondary text */
+
+    /* Accent — cyan tint surfaces for active/highlight states */
+    --accent: 0.32 0.07 210;
+    --accent-foreground: 0.9 0.09 205;
+
+    /* Destructive — clear red for delete */
+    --destructive: 0.62 0.2 25;
+    --destructive-foreground: 0.98 0.004 25;
+
+    --success: 0.78 0.16 155;
+    --success-foreground: 0.16 0.045 155;
+    --warning: 0.8 0.14 80;
+    --warning-foreground: 0.16 0.045 80;
+
+    --border: 0.33 0.06 235; /* hairline cyan-tinted border */
+    --input: 0.34 0.06 240;
+    --ring: 0.82 0.145 205;
+
+    --chart-1: 0.82 0.145 205;
+    --chart-2: 0.7 0.11 220;
+    --chart-3: 0.8 0.14 80;
+    --chart-4: 0.78 0.16 155;
+    --chart-5: 0.62 0.2 25;
+
+    --sidebar: 0.2 0.05 260;
+    --sidebar-foreground: 0.975 0.006 250;
+    --sidebar-primary: 0.82 0.145 205;
+    --sidebar-primary-foreground: 0.16 0.045 262;
+    --sidebar-accent: 0.32 0.07 210;
+    --sidebar-accent-foreground: 0.9 0.09 205;
+    --sidebar-border: 0.33 0.06 235;
+    --sidebar-ring: 0.82 0.145 205;
+
+    /* Structural extras */
+    --header: 0.175 0.048 262;
+    --header-foreground: 0.975 0.006 250;
+    --nav: 0.2 0.05 260; /* translucent bottom bar base */
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(
+      180deg,
+      oklch(0.86 0.14 200) 0%,
+      oklch(0.78 0.15 210) 100%
+    );
+    --gradient-subtle: linear-gradient(
+      180deg,
+      oklch(0.245 0.055 258) 0%,
+      oklch(0.215 0.05 260) 100%
+    );
+    --gradient-canvas: radial-gradient(
+        120% 55% at 50% 0%,
+        oklch(0.3 0.09 250 / 0.55) 0%,
+        oklch(0.2 0.06 260 / 0) 60%
+      ),
+      linear-gradient(
+        180deg,
+        oklch(var(--bg-top)) 0%,
+        oklch(var(--bg-mid)) 45%,
+        oklch(var(--bg-bottom)) 100%
+      );
+  }
+
+  /* App is dark-only; keep .dark identical so a stray class never breaks it. */
+  .dark {
+    --background: 0.185 0.05 260;
+    --foreground: 0.975 0.006 250;
+    --card: 0.235 0.055 258;
+    --card-foreground: 0.975 0.006 250;
+    --popover: 0.255 0.06 258;
+    --popover-foreground: 0.975 0.006 250;
+    --primary: 0.82 0.145 205;
+    --primary-foreground: 0.16 0.045 262;
+    --secondary: 0.265 0.05 258;
+    --secondary-foreground: 0.9 0.012 250;
+    --muted: 0.265 0.05 258;
+    --muted-foreground: 0.68 0.028 250;
+    --accent: 0.32 0.07 210;
+    --accent-foreground: 0.9 0.09 205;
+    --destructive: 0.62 0.2 25;
+    --destructive-foreground: 0.98 0.004 25;
+    --success: 0.78 0.16 155;
+    --success-foreground: 0.16 0.045 155;
+    --warning: 0.8 0.14 80;
+    --warning-foreground: 0.16 0.045 80;
+    --border: 0.33 0.06 235;
+    --input: 0.34 0.06 240;
+    --ring: 0.82 0.145 205;
+    --header: 0.175 0.048 262;
+    --header-foreground: 0.975 0.006 250;
+    --nav: 0.2 0.05 260;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    background-image: var(--gradient-canvas);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
+
+@layer utilities {
+  .transition-smooth {
+    transition-property: color, background-color, border-color,
+      text-decoration-color, fill, stroke, outline-color, opacity, box-shadow,
+      transform, filter, backdrop-filter;
+    transition-duration: 0.3s;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .shadow-subtle {
+    box-shadow: 0 1px 2px 0 oklch(0.1 0.03 260 / 0.4), 0 1px 3px 0
+      oklch(0.1 0.03 260 / 0.35);
+  }
+  .shadow-elevated {
+    box-shadow: 0 8px 24px -6px oklch(0.1 0.03 260 / 0.55), 0 2px 8px -2px
+      oklch(0.1 0.03 260 / 0.4);
+  }
+  .shadow-header {
+    box-shadow: 0 2px 12px -2px oklch(0.1 0.04 260 / 0.5);
+  }
+  /* Cyan glow for the central action button and active accents */
+  .shadow-glow {
+    box-shadow: 0 0 0 1px oklch(var(--primary) / 0.5), 0 0 28px -2px
+      oklch(var(--primary) / 0.55), 0 0 60px -8px oklch(var(--primary) / 0.4);
+  }
+  .shadow-glow-soft {
+    box-shadow: 0 0 18px -4px oklch(var(--primary) / 0.4);
+  }
+  .bg-header {
+    background-color: oklch(var(--header) / 0.85);
+    backdrop-filter: blur(14px) saturate(140%);
+  }
+  .text-header-foreground {
+    color: oklch(var(--header-foreground));
+  }
+  .bg-nav {
+    background-color: oklch(var(--nav) / 0.82);
+    backdrop-filter: blur(18px) saturate(150%);
+  }
+  .bg-gradient-primary {
+    background-image: var(--gradient-primary);
+  }
+  .bg-gradient-subtle {
+    background-image: var(--gradient-subtle);
+  }
+  .bg-gradient-canvas {
+    background-image: var(--gradient-canvas);
+  }
+  /* Card with hairline cyan-tinted border */
+  .card-surface {
+    background-color: oklch(var(--card) / 0.92);
+    border: 1px solid oklch(var(--border) / 0.7);
+    backdrop-filter: blur(6px);
+  }
+  /* Touch target guarantee — 48px minimum for all interactive controls */
+  .touch-target {
+    min-height: 48px;
+  }
+  /* Safe-area padding for the fixed bottom nav */
+  .pb-safe {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+  }
+  .pb-nav {
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 6rem);
+  }
+  /* Hide scrollbar on the segmented nav while keeping it scrollable */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .skeleton-shimmer {
+    background: linear-gradient(
+      90deg,
+      oklch(var(--muted)) 0%,
+      oklch(var(--card)) 50%,
+      oklch(var(--muted)) 100%
+    );
+    background-size: 200% 100%;
+    animation: skeleton-sweep 1.4s ease-in-out infinite;
+  }
+  @keyframes skeleton-sweep {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
+  }
+}

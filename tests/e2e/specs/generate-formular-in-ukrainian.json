@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "generate-formular-in-ukrainian",
+    "kind": "interactive",
+    "goal": "Die Kamera-Übersetzung ist von der Startseite aus erreichbar",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Open the app",
+      "Press the Kamera-Übersetzung card"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Kamera-Übersetzung"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Kamera"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Text erkennen"
+      }
+    ]
+  }
+}

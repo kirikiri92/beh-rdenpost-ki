@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "flows": {
+    "camera-and-archive-empty": {
+      "plan": [
+        "f2427ef0e8ad3bc7",
+        "fe6ade229ef7f223"
+      ],
+      "last": "passed"
+    },
+    "empty-description-is-rejected": {
+      "plan": [
+        "34d03281ffdffa4d",
+        "af2e18b386a75d0e"
+      ],
+      "last": "passed"
+    },
+    "generate-antrag-and-open-in-archive": {
+      "plan": [
+        "34d03281ffdffa4d",
+        "af2e18b386a75d0e"
+      ],
+      "last": "passed"
+    },
+    "generate-brief-in-russian": {
+      "plan": [
+        "34d03281ffdffa4d",
+        "af2e18b386a75d0e"
+      ],
+      "last": "passed"
+    },
+    "generate-formular-in-ukrainian": {
+      "plan": [
+        "34d03281ffdffa4d",
+        "af2e18b386a75d0e"
+      ],
+      "last": "passed"
+    },
+    "installable-web-app": {
+      "plan": [
+        "b438d5de9573197a",
+        "bb67050e92030e06"
+      ],
+      "last": "passed"
+    },
+    "nav-start-activity-only": {
+      "plan": [
+        "34d03281ffdffa4d",
+        "5a5cbb76d41acbc4",
+        "af2e18b386a75d0e"
+      ],
+      "last": "passed"
+    },
+    "translate-de-ru": {
+      "plan": [
+        "1d087dd513ee6c7d",
+        "b5456608607f5476"
+      ],
+      "last": "failed"
+    },
+    "translate-ru-uk": {
+      "plan": [
+        "10601d0eb11a69b6",
+        "b5456608607f5476"
+      ],
+      "last": "passed"
+    },
+    "translate-uk-de": {
+      "plan": [
+        "835783cfaa9c634f",
+        "b5456608607f5476"
+      ],
+      "last": "passed"
+    },
+    "translator-and-activity": {
+      "plan": [
+        "f2427ef0e8ad3bc7",
+        "fe6ade229ef7f223"
+      ],
+      "last": "passed"
+    },
+    "translator-usable-and-archive-empty": {
+      "plan": [
+        "7997079eba6febe5",
+        "dbf28dbd794ddebc"
+      ],
+      "last": "passed"
+    },
+    "voice-capture-saved": {
+      "plan": [
+        "f2427ef0e8ad3bc7"
+      ],
+      "last": "passed"
+    }
+  },
+  "order": [
+    "translator-usable-and-archive-empty",
+    "translator-and-activity",
+    "camera-and-archive-empty",
+    "voice-capture-saved",
+    "translate-de-ru",
+    "translate-ru-uk",
+    "translate-uk-de",
+    "nav-start-activity-only",
+    "installable-web-app",
+    "generate-antrag-and-open-in-archive",
+    "generate-brief-in-russian",
+    "generate-formular-in-ukrainian",
+    "empty-description-is-rejected"
+  ]
+}

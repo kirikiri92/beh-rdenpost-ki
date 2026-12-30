@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "voice-capture-saved",
+    "kind": "interactive",
+    "goal": "Kamera-Erfassung im neuen Design öffnen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the app",
+      "Press Kamera öffnen"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dokument fotografieren, Text erkennen und in Ihre Sprache übersetzen."
+      }
+    ]
+  }
+}

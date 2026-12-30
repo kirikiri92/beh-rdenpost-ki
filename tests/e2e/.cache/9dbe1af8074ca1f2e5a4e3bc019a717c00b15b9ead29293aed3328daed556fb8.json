@@ -1,0 +1,90 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T10:42:36.458Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "type",
+        "summary": "type \"Hallo Welt\" into textbox \"Von\"",
+        "target": {
+          "role": "textbox",
+          "name": "Von",
+          "placeholder": "Text eingeben …"
+        },
+        "value": "Hallo Welt"
+      },
+      {
+        "name": "tap",
+        "summary": "tap button \"Übersetzen\"",
+        "target": {
+          "role": "button",
+          "name": "Übersetzen"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "translator-and-activity.e2e.ts::translator-and-activity",
+      "targetId": "web",
+      "instructionDigest": "19702d94cf080c6547473b4e33a373addf54e5aa463ef254a2fad20f20cae383",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Typed \"Hallo Welt\" into the Von text field and pressed Übersetzen. A \"Übersetzung\" card appeared with the Russian translation result and buttons Kopieren and Im Archiv speichern (not pressed).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "textbox",
+        "name": "Von",
+        "text": "Hallo Welt",
+        "placeholder": "Text eingeben …",
+        "value": "Hallo Welt"
+      },
+      {
+        "role": "heading",
+        "name": "Übersetzung"
+      },
+      {
+        "text": "Русский"
+      },
+      {
+        "text": "Mock AI reply to: You are a professional translator for official correspondence. Translate the following text from German into Russian. Preserve the original meaning, tone and formatting. Return ONLY the translated text, with no explanations, notes or quotation marks. Hallo Welt"
+      },
+      {
+        "role": "button",
+        "name": "Kopieren"
+      },
+      {
+        "role": "button",
+        "name": "Im Archiv speichern"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "textbox",
+        "name": "Von",
+        "placeholder": "Text eingeben …"
+      }
+    ],
+    "endWaitMs": 13338,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

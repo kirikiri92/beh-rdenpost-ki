@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "translate-uk-de",
+    "kind": "interactive",
+    "goal": "Ukrainischen Text eingeben und die deutsche Übersetzung sehen",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the Übersetzer screen",
+      "Translate the Ukrainian text Допомога with the target language Deutsch"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Übersetzer"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Wohngeld"
+      }
+    ],
+    "mocks": {
+      "inference": [
+        {
+          "match": "Допомога",
+          "reply": "Wohngeld"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "generate-antrag-and-open-in-archive",
+    "kind": "interactive",
+    "goal": "Das Archiv ist von der Startseite aus erreichbar und zeigt den leeren Zustand",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Open the app",
+      "Press the Archiv card",
+      "Press the Start tab"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Archiv"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Archiv"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Noch keine Aufnahmen gespeichert."
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Brief erfassen"
+      }
+    ]
+  }
+}

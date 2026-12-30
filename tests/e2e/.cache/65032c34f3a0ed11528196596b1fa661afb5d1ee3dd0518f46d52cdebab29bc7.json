@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T08:27:00.576Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Aufnahme starten\" in \"Zuhören\"",
+        "target": {
+          "role": "button",
+          "name": "Aufnahme starten",
+          "within": "Zuhören"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "voice-capture-saved.e2e.ts::voice-capture-saved",
+      "targetId": "web",
+      "instructionDigest": "9b61ac7ece02908b46b48bfb67ac7bb54fdfa1b4d8aa999d8967511fe627c96a",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Pressed \"Aufnahme starten\". The app switched to the capture panel with an \"Erkannter Text\" textbox, \"Speichern\" and \"Abbrechen\" buttons, and showed the alert \"Mikrofonzugriff nicht möglich. Bitte erlauben Sie den Zugriff in Ihrem Browser.\" (microphone unavailable in this environment).",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "alert",
+        "name": "Mikrofonzugriff nicht möglich. Bitte erlauben Sie den Zugriff in Ihrem Browser."
+      },
+      {
+        "text": "Mikrofonzugriff nicht möglich. Bitte erlauben Sie den Zugriff in Ihrem Browser."
+      },
+      {
+        "text": "Erkannter Text"
+      },
+      {
+        "role": "textbox",
+        "name": "Erkannter Text",
+        "placeholder": "Sprechen Sie Ihr Anliegen ein oder tippen Sie den Text hier ein."
+      },
+      {
+        "role": "button",
+        "name": "Speichern"
+      },
+      {
+        "role": "button",
+        "name": "Abbrechen"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Aufnahme starten"
+      },
+      {
+        "role": "button",
+        "name": "Erkannter Text"
+      }
+    ],
+    "endWaitMs": 10783,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

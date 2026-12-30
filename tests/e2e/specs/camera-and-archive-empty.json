@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "camera-and-archive-empty",
+    "kind": "interactive",
+    "goal": "Kamera-Übersetzung erreichbar und Archiv mit Leerzustand im neuen Design",
+    "requirementIndexes": [],
+    "acceptanceCriteriaIndexes": [],
+    "steps": [
+      "Open the app",
+      "Press Kamera-Übersetzung",
+      "Press Start",
+      "Press Archiv"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Start"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Dokument fotografieren, Text erkennen und in Ihre Sprache übersetzen."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Text erkennen"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 3,
+        "expectText": "Noch keine Aufnahmen gespeichert."
+      }
+    ]
+  }
+}

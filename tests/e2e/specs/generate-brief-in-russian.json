@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "generate-brief-in-russian",
+    "kind": "interactive",
+    "goal": "Der Übersetzer ist von der Startseite aus erreichbar",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      1
+    ],
+    "steps": [
+      "Open the app",
+      "Press the Übersetzer card"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Übersetzer"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Text eingeben und zwischen Deutsch, Russisch und Ukrainisch übersetzen."
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Übersetzen"
+      }
+    ]
+  }
+}

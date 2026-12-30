@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:01:54.014Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Zum Archiv\" in \"Ihr Schriftstück\"",
+        "target": {
+          "role": "button",
+          "name": "Zum Archiv",
+          "within": "Ihr Schriftstück"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "generate-antrag-and-open-in-archive.e2e.ts::generate-antrag-and-open-in-archive",
+      "targetId": "web",
+      "instructionDigest": "80e2616dfd383d681280295c0474f914ddd0ded4e3bcb286cba264dcfadecb63",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped \"Zum Archiv\"; the Archiv screen opened with heading \"Archiv\" and one list item \"Antrag 30.12.2026, 11:01 – Antrag auf Wohngeld\" with Öffnen and Löschen buttons. Did not press Öffnen.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "role": "heading",
+        "name": "Archiv"
+      },
+      {
+        "text": "Ihre Aufnahmen und Übersetzungen auf diesem Gerät."
+      },
+      {
+        "text": "Antrag auf Wohngeld Sehr geehrte Damen und Herren, hiermit beantrage ich die Gewährung von Wohngeld für meine vierköpfige Familie. Mit freun…"
+      },
+      {
+        "role": "button",
+        "name": "Öffnen"
+      },
+      {
+        "role": "button",
+        "name": "Löschen"
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "heading",
+        "name": "Schriftstück erstellen"
+      },
+      {
+        "text": "Beschreiben Sie Ihr Anliegen – die KI formuliert ein passendes Schriftstück."
+      },
+      {
+        "text": "Art des Schriftstücks"
+      },
+      {
+        "text": "Brief"
+      },
+      {
+        "text": "Formular"
+      },
+      {
+        "text": "Grundlage"
+      },
+      {
+        "role": "button",
+        "name": "Beschreibung",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Gespeicherte Aufnahme"
+      }
+    ],
+    "endWaitMs": 10779,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}

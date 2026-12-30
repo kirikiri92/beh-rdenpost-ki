@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "installable-web-app",
+    "kind": "static",
+    "goal": "Die App ist als Web-App installierbar: Manifest und Startbildschirm-Metadaten sind vorhanden",
+    "requirementIndexes": [
+      1
+    ],
+    "acceptanceCriteriaIndexes": [
+      2
+    ],
+    "steps": [
+      "Open the app"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Start"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Aktivität"
+      },
+      {
+        "afterStep": 0,
+        "assert": "Die Seite verlinkt /manifest.webmanifest und trägt theme-color, apple-mobile-web-app-capable und apple-touch-icon, sodass die App über den Browser zum Startbildschirm hinzugefügt werden kann."
+      }
+    ]
+  }
+}

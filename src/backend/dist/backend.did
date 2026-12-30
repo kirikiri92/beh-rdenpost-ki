@@ -1,0 +1,145 @@
+type Value = 
+ variant {
+   "bool": bool;
+   float: float64;
+   "int": int;
+   "nat": nat;
+   "null";
+   "text": text;
+ };
+type UserRole = 
+ variant {
+   admin;
+   guest;
+   user;
+ };
+type TranslationResult = 
+ record {
+   source: Language;
+   target: Language;
+   "text": text;
+ };
+type TranslationError = 
+ variant {
+   emptyText;
+   inferenceFailed: text;
+   sameLanguage;
+   textTooLong;
+ };
+type Timestamp = int;
+type Result__1 = 
+ record {
+   hasMore: bool;
+   rows: vec vec Cell;
+ };
+type Result_3 = 
+ variant {
+   err: Error;
+   ok;
+ };
+type Result_2 = 
+ variant {
+   err: DocumentError;
+   ok;
+ };
+type Result_1 = 
+ variant {
+   err: DocumentError;
+   ok: DocumentView;
+ };
+type Result = 
+ variant {
+   err: TranslationError;
+   ok: TranslationResult;
+ };
+type Language = 
+ variant {
+   de;
+   ru;
+   uk;
+ };
+type GenerateDocumentRequest = 
+ record {
+   kind: DocumentKind;
+   language: Language;
+   source: DocumentSource;
+ };
+type Error = 
+ variant {
+   AmbiguousAttribute: record {
+                         field: text;
+                         sources: vec text;
+                       };
+   FrontendOriginMismatch: record {
+                             expected: vec text;
+                             got: text;
+                           };
+   FrontendOriginsNotConfigured;
+   MalformedCandid;
+   MissingField: text;
+   MixedSsoSources: record {
+                      otherKeys: vec text;
+                      ssoKeys: vec text;
+                    };
+   NoAttributes;
+   Stale: record {ageNs: nat;};
+   UnknownNonce;
+   UntrustedSsoSource: record {domain: text;};
+ };
+type DocumentView = 
+ record {
+   body: text;
+   createdAt: Timestamp;
+   id: DocumentId;
+   kind: DocumentKind;
+   language: Language;
+   title: text;
+ };
+type DocumentSource = 
+ variant {
+   capture: text;
+   description: text;
+ };
+type DocumentKind = 
+ variant {
+   antrag;
+   brief;
+   formular;
+ };
+type DocumentId = nat;
+type DocumentError = 
+ variant {
+   emptyInput;
+   inferenceFailed: text;
+   inputTooLong;
+   inputTooShort;
+   notAuthorized;
+   notFound;
+ };
+type Cell = 
+ record {
+   name: text;
+   value: Value;
+ };
+service : {
+  _initialize_access_control: () -> ();
+  _internet_identity_sign_in_finish: () -> (Result_3);
+  _internet_identity_sign_in_start: () -> (blob);
+  assignCallerUserRole: (user: principal, role: UserRole) -> ();
+  deleteDocument: (id: DocumentId) -> (Result_2);
+  execute: (qJson: text) -> (Result__1) query;
+  /// Generate a document of the requested kind in the requested language from
+  /// the caller's description or capture text, store it for the caller, and
+  /// return the stored view. Anonymous-callable. One call creates exactly one
+  /// document (not idempotent). See `types/documents.mo` for validation rules.
+  generateDocument: (request: GenerateDocumentRequest) -> (Result_1);
+  getApiDoc: () -> (text) query;
+  getCallerUserRole: () -> (UserRole) query;
+  getDocument: (id: DocumentId) -> (Result_1) query;
+  isCallerAdmin: () -> (bool) query;
+  listDocuments: () -> (vec DocumentView) query;
+  schema: () -> (text) query;
+  /// Translate `text` from `source` to `target` (German, Russian, Ukrainian).
+  /// Anonymous-callable. See `types/translation.mo` for validation rules.
+  translate: ("text": text, source: Language, target: Language) -> (Result);
+}

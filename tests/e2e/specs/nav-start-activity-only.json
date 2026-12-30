@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "spec": {
+    "id": "nav-start-activity-only",
+    "kind": "interactive",
+    "goal": "Die untere Navigation zeigt nur Start und Aktivität, und beide Bereiche sind erreichbar",
+    "requirementIndexes": [
+      0
+    ],
+    "acceptanceCriteriaIndexes": [
+      0,
+      1
+    ],
+    "steps": [
+      "Open the app",
+      "Press the Aktivität tab",
+      "Press the Start tab"
+    ],
+    "checks": [
+      {
+        "afterStep": 0,
+        "expectText": "Start"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Aktivität"
+      },
+      {
+        "afterStep": 0,
+        "expectNoText": "Profil"
+      },
+      {
+        "afterStep": 0,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 1,
+        "expectText": "Ihre zuletzt gespeicherten Aufnahmen."
+      },
+      {
+        "afterStep": 1,
+        "expectNoText": "Profil"
+      },
+      {
+        "afterStep": 2,
+        "expectText": "Brief erfassen"
+      },
+      {
+        "afterStep": 2,
+        "expectNoText": "Profil"
+      }
+    ]
+  }
+}

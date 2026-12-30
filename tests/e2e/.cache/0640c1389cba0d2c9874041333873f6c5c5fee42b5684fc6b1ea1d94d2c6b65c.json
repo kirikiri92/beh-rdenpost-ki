@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "trace-1",
+  "createdAt": "2026-12-30T11:21:02.320Z",
+  "payload": {
+    "actions": [
+      {
+        "name": "tap",
+        "summary": "tap button \"Übersetzer Texte eingeben & übersetzen\"",
+        "target": {
+          "role": "button",
+          "name": "Übersetzer Texte eingeben & übersetzen"
+        }
+      }
+    ],
+    "executor": {
+      "name": "e2e-default-agent",
+      "version": "2"
+    },
+    "recordedFor": {
+      "testId": "translate-ru-uk.e2e.ts::translate-ru-uk",
+      "targetId": "web",
+      "instructionDigest": "05b50c592df20a7c0ed3779174c769e71ba590696180350e71684a8c6837bd46",
+      "paramsDigest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "callIndex": 0,
+      "agent": "default"
+    },
+    "recordedBy": {
+      "provider": "caffeine-inference.chat",
+      "model": "deepseek-v4.1-flash"
+    },
+    "summary": "Tapped the Übersetzer card on the home screen; the Übersetzer screen opened with Von/Nach language selectors (Von: Deutsch pressed, Nach: Русский pressed), a \"Von\" textbox and an \"Übersetzen\" button.",
+    "startPath": "/",
+    "endPath": "/",
+    "endAnchors": [
+      {
+        "text": "Text eingeben und zwischen Deutsch, Russisch und Ukrainisch übersetzen."
+      },
+      {
+        "text": "Von"
+      },
+      {
+        "role": "button",
+        "name": "Deutsch",
+        "states": [
+          "pressed"
+        ]
+      },
+      {
+        "role": "button",
+        "name": "Русский"
+      },
+      {
+        "role": "button",
+        "name": "Українська"
+      },
+      {
+        "text": "Nach"
+      },
+      {
+        "role": "button",
+        "name": "Deutsch"
+      },
+      {
+        "role": "button",
+        "name": "Русский",
+        "states": [
+          "pressed"
+        ]
+      }
+    ],
+    "goneAnchors": [
+      {
+        "role": "button",
+        "name": "Kamera öffnen"
+      },
+      {
+        "role": "heading",
+        "name": "Brief erfassen"
+      },
+      {
+        "text": "Foto machen oder Text einfügen"
+      },
+      {
+        "text": "Texte eingeben & übersetzen"
+      },
+      {
+        "role": "heading",
+        "name": "Kamera-Übersetzung"
+      },
+      {
+        "text": "Dokumente direkt scannen"
+      },
+      {
+        "role": "heading",
+        "name": "Archiv"
+      },
+      {
+        "text": "Gespeicherte Briefe"
+      }
+    ],
+    "endWaitMs": 10719,
+    "keyedBy": {
+      "cacheSchema": "trace-1",
+      "policyVersion": "conservative/6",
+      "project": "403fcccf39e2650a7e389bda5a9246bfe8c725769a98b3a749be67a096c16423",
+      "platform": "web",
+      "engineName": "web",
+      "engineSpiVersion": 1,
+      "appIdentity": "aec5acc8a8d7ba14d388c35095196d67ae7ad7199ff1168a3230addcf190cf8d",
+      "agentContextDigest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  }
+}
